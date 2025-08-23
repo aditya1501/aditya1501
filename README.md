@@ -18,14 +18,11 @@
 
 ## 🎯 Current Status
 
-- 🔭 I'm currently working with **@Money View** (Previously @Tekion)
-- 🌱 I'm currently learning **Go microservices architecture** and **Java Virtual Threads**
+- 🔭 I'm currently working with **@Money View** 
 - 💬 Ask me about **Java, Spring Boot, AWS, Microservices, Kafka, Redis, MongoDB**
 - 📫 How to reach me: **[Gmail - adityarao1501@gmail.com](mailto:adityarao1501@gmail.com)**
 - 📝 I regularly write articles on **[Medium](https://medium.com/@aadityar)**
-- 🎮 Fun fact: **I am a technophile, tech geek, and Solo Leveling fan who loves development!**
-- 😄 Pronouns: **he/his**
-
+- 🎮 Fun fact: **I am a technophile, tech geek who loves development!**
 <br/>
 
 ## 🌐 Connect with me:
@@ -167,10 +164,3 @@
 
 ---
 
-<div align="center">
-  
-  ### 🎌 "The weakest people are those who give up. But those who endure and overcome their trials become the strongest." - Solo Leveling
-  
-  **Thanks for visiting my profile! Let's connect and build something amazing together! 🚀**
-  
-</div>
