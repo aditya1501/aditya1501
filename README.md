@@ -10,7 +10,7 @@ I'm a backend software engineer in Bengaluru with 5 years of experience in finte
 - **Tekion:** a pricing engine migration across 1,000+ dealers and 2M+ deals, with pricing latency cut by 60% and search cut from 800ms to 90ms
 - **WheelsEye:** a move from REST to gRPC with 45% smaller payloads and about 3x throughput
 
-That code is private. These projects are public:
+Public projects:
 
 - **[llm-engineering-lab](https://github.com/aditya1501/llm-engineering-lab):** reproducible engineering challenges for production LLM applications, starting with hallucination detection
 - **[DesignPatterns](https://github.com/aditya1501/DesignPatterns):** the Decorator and Strategy patterns in Java
