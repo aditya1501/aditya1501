@@ -1,18 +1,18 @@
 # Hi, I'm Aditya Rao
 
-I'm a backend software engineer in Bengaluru with 5 years of experience in fintech and automotive retail. I build systems that keep working when the things they depend on don't: slow providers, failed vendor calls, retries and replays.
+I'm a backend software engineer in Bengaluru with 4.5 years of experience in fintech and automotive retail. I build systems that keep working when the things they depend on don't: slow providers, failed vendor calls, retries and replays.
 
 [Portfolio](https://aditya1501.github.io/aditya-portfolio/) · [LinkedIn](https://www.linkedin.com/in/adityaraoo/) · [Medium](https://medium.com/@aadityar) · [Email](mailto:adityarao1501@gmail.com)
 
 ## Some of what I've worked on
 
-- **Moneyview:** a notification service handling 100M+ messages a month, and identity verification flows serving 4M+ requests a day at 99.95% availability
+- **Moneyview:** a notification service handling 100M+ messages a month, and a rewards service built from scratch with safeguards against duplicate payouts
 - **Tekion:** a pricing engine migration across 1,000+ dealers and 2M+ deals, with pricing latency cut by 60% and search cut from 800ms to 90ms
 - **WheelsEye:** a move from REST to gRPC with 45% smaller payloads and about 3x throughput
 
 Public projects:
 
-- **[llm-engineering-lab](https://github.com/aditya1501/llm-engineering-lab):** reproducible engineering challenges for production LLM applications, starting with hallucination detection
+- **[llm-engineering-lab](https://github.com/aditya1501/llm-engineering-lab):** reproducible engineering challenges for production LLM applications, with hallucination detection and multi-agent orchestration ready
 - **[DesignPatterns](https://github.com/aditya1501/DesignPatterns):** the Decorator and Strategy patterns in Java
 
 ## Tools I use
